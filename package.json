@@ -79,6 +79,7 @@
     "html-rewriter-wasm": "^0.4.1"
   },
   "overrides": {
+    "glob": "^14.0.6",
     "minimatch": "^11.0.10"
   }
 }
