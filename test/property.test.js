@@ -1,6 +1,6 @@
 import assert from "node:assert";
 import { describe, test } from "node:test";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import convertJsonResume from "../dist/cli/convert/jsonResume.js";
 import normalize from "../dist/core/normalize.js";
 
